@@ -30,4 +30,8 @@ return losses;
 // TODO: Implement CalcWinPercentage()
 
 // TODO: Implement PrintStanding() // You should use CalcWinPercentage here ...
-
+void PrintStanding() {
+std::cout << "Team name: " << name << std::endl;
+std::cout << "Wins: " << wins << std::endl;
+std::cout << "Lossess: " << losses << std::endl;
+}
