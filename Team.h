@@ -9,11 +9,13 @@ public:
      // TODO: Declare/prototype mutator functions - 
      //       SetName, SetWins, SetLosses
      void SetName(std::string inName);
-
+     void SetWins (int wins);
+     void SetLosses (int losses);
      // TODO: Declare/prototype accessor functions - 
      //       GetName, GetWins, GetLosses
      std::string GetName();
-     
+     int GetWins;
+     int GetLosses;
      // Other methods:     
      double CalcWinPercentage();
      void PrintRecord();
