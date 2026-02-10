@@ -40,3 +40,4 @@ void Team::PrintStanding(double percentage, std::string name) {
 	else {
 		std::cout << "The percentage is " << setprecision(1) << percentage << "% Team " << name << :lost!: << std::endl;
 	     }
+}
