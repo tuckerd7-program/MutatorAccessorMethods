@@ -28,16 +28,18 @@ int Team::GetLosses(){
 }
 
 // TODO: Implement CalcWinPercentage()
-CaclWinPercentage (int wins, int losses) {
-double percentage = wins / (wins + losses);
-return percentage;
+double Team::CalcWinPercentage() {
+	double percentage = wins / static_cast<double>(wins + losses);
+	return percentage;
 }
+
 // TODO: Implement PrintStanding() // You should use CalcWinPercentage here ...
-void Team::PrintStanding(double percentage, std::string name) {
-	if (percentage >= 0.5) {
-		std::cout << "The percentage is " << setprecision(1) << percentage << "% Team " << name << "won!" << std::endl;
+void Team::PrintStanding() {
+	double calcWins = CalcWinPercentage();
+	if (calcWins >= 0.5) {
+		std::cout << "The percentage is " << std::fixed << std::setprecision(2) << calcWins << "% Team " << name << " won!" << std::endl;
 		}
 	else {
-		std::cout << "The percentage is " << setprecision(1) << percentage << "% Team " << name << :lost!: << std::endl;
+		std::cout << "The percentage is " << std::fixed << std::setprecision(2) << calcWins << "% Team " << name << " lost!" << std::endl;
 	     }
-}
+     }
