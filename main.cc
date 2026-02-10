@@ -35,7 +35,7 @@ int main() {
    // Print all the team records
    std::cout << std::endl << "Team Records:" << std::endl;
    for (int idx=0; idx<teamCount; idx++) {
-      teams[idx].PrintRecord();
+      teams[idx].PrintStanding();
    }
    
    return 0;

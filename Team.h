@@ -18,7 +18,7 @@ public:
      int GetLosses();
      // Other methods:     
      double CalcWinPercentage();
-     void PrintRecord();
+     void PrintStanding();
 
 
 // Member fields:
